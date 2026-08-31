@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "LuxeSalon",
+    "slug": "luxe-salon-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090a0f"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090a0f"
+      }
+    }
+  }
+}
