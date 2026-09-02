@@ -63,6 +63,8 @@ exports.register = async (req, res) => {
         phone || '',
         email.toLowerCase(),
         'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&auto=format&fit=crop&q=80',
+        'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=200&auto=format&fit=crop&q=80'
+      );
       createdSalonId = salonRes.lastInsertRowid;
 
       // Seed starter services for the newly created salon
